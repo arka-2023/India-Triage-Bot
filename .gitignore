@@ -1,0 +1,15 @@
+venv/
+__pycache__/
+*.pyc
+
+triage.db
+
+.env
+
+models/
+whisper_models/
+
+.vscode/
+.idea/
+
+*.log
