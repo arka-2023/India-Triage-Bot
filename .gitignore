@@ -1,15 +1,35 @@
-venv/
+# Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-triage.db
-
+# Virtual Environment
+venv/
 .env
 
-models/
-whisper_models/
+# Database
+*.db
 
+# VS Code
 .vscode/
-.idea/
 
+# Logs
 *.log
+
+# Build
+build/
+dist/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Model Files
+*.pt
+*.pth
+*.h5
+*.onnx
+
+# Whisper Temp Files
+temp_*
